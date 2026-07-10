@@ -30,9 +30,13 @@ Add a channel or video → fetch metadata → pull transcripts → run Claude an
 | Layer | Tech |
 |---|---|
 | Client | React 18, TypeScript, Wouter, TanStack Query, shadcn/ui, Tailwind, Vite |
-| Server | Node Express, Drizzle ORM, Neon/Postgres |
+| Server | Node Express, Drizzle ORM, **Supabase Postgres** (or any Postgres) |
 | Workers | Python (YouTube fetch, transcripts, Claude analysis) |
-| Edge options | Cloudflare Worker, Netlify function proxy (legacy path) |
+| Public product site | **Cloudflare Pages** — [yt-intel-one.pages.dev](https://yt-intel-one.pages.dev) |
+| Data API (public site) | Cloudflare Functions → Supabase REST (`yt_insights`, `yt_channels`, `yt_videos`) |
+| Edge options | Cloudflare Worker transcript proxy (preferred); Netlify path is legacy |
+
+**Public URL:** https://yt-intel-one.pages.dev
 
 ## Architecture
 
