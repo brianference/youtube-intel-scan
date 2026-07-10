@@ -9,6 +9,9 @@ vite.config.ts.*
 .env
 .env.local
 .env.production
+.dev.vars
+*.pem
+.wrangler/
 
 # Logs
 *.log

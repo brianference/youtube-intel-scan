@@ -190,14 +190,14 @@ export default function Dashboard() {
       <div className="text-center space-y-4 py-8">
         <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full text-primary text-sm font-medium mb-4">
           <Sparkles className="h-4 w-4" />
-          <span>AI-Powered PM Insights</span>
+          <span>Grounded in real transcripts</span>
         </div>
-        <h1 className="text-4xl md:text-5xl font-bold">
-          YouTube Transcript Analyzer
+        <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
+          YouTube Intel Scan
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Extract actionable product management insights from YouTube channels.
-          Learn strategies, frameworks, and best practices from industry leaders.
+          Ingest channels and videos, pull transcripts, and extract structured PM insights
+          (RICE, actions, tools) that cite the source transcript — not invented advice.
         </p>
       </div>
 

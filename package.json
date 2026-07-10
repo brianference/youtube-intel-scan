@@ -1,8 +1,13 @@
 {
-  "name": "rest-express",
-  "version": "1.0.0",
+  "name": "youtube-intel-scan",
+  "version": "1.1.0",
+  "description": "YouTube channel intelligence: transcripts and AI PM insights grounded in real video text. React + Express + Python + PostgreSQL.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brianference/youtube-intel-scan.git"
+  },
   "scripts": {
     "dev": "NODE_ENV=development tsx server/index.ts",
     "build": "vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
@@ -10,6 +15,7 @@
     "check": "tsc",
     "db:push": "drizzle-kit push"
   },
+
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
     "@jridgewell/trace-mapping": "^0.3.25",
